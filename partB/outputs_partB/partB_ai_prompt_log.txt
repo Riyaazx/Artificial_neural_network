@@ -1,0 +1,39 @@
+Tool used: ChatGPT
+
+Purpose:
+Used for guidance on improving Part B compared with Part A, especially for
+architecture, regularisation, training strategy, feature engineering, and uncertainty analysis.
+
+Prompts used:
+1. Help me improve my Part B ANN for future vehicle speed prediction using the same
+   preprocessed dataset and the same grouped train/test split as Part A.
+2. Suggest a stronger feedforward ANN architecture for this regression task in PyTorch,
+   but keep the comparison fair with Part A.
+3. Suggest small additional engineered features that can be created only from the
+   existing cleaned columns in my dataset.
+4. Suggest training improvements for Part B, such as regularisation, scheduler choice,
+   and early stopping, for a regression ANN in PyTorch.
+5. Suggest a simple uncertainty method for a regression ANN that I can explain clearly
+   in my report and compare with Part A.
+6. Which suggestions should I avoid if I want Part B to stay comparable and fair
+   against Part A?
+
+Suggestions adopted:
+- deeper ANN than Part A
+- Batch Normalization
+- Dropout
+- ReduceLROnPlateau
+- early stopping
+- small engineered features from the same cleaned dataset
+- MC Dropout for uncertainty analysis
+- extra evaluation plots
+
+Suggestions rejected:
+- very large models
+- ensemble methods
+- changing the dataset
+- changing the grouped split
+- methods that would make comparison unfair
+
+Reason for rejected suggestions:
+Rejected to keep the comparison fair, reproducible, and easy to explain.

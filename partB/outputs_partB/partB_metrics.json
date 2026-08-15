@@ -1,0 +1,20 @@
+{
+  "model": "Part B - GenAI-assisted ANN (PyTorch)",
+  "architecture": "Input(11)->128->64->32->1 with BatchNorm and Dropout",
+  "optimizer": "Adam",
+  "epochs_trained": 13,
+  "batch_size": 256,
+  "features_count": 11,
+  "params_count": 12289,
+  "split_method": "Grouped by Vehicle_ID",
+  "reported_predictions": "MC dropout mean",
+  "test_rmse": 4.819495298368231,
+  "test_mae": 2.8023105592495505,
+  "test_r2": 0.8165554300924752,
+  "test_rmse_det": 4.7900092590919945,
+  "test_mae_det": 2.6599019745469983,
+  "test_r2_det": 0.8187932193039752,
+  "flagged_samples": 1858,
+  "uncertainty_threshold": 1.81094491481781,
+  "mc_dropout_runs": 20
+}

@@ -1,0 +1,9 @@
+check,count
+duplicate_rows_removed,0
+negative_current_speed_rows,0
+negative_future_speed_rows,0
+negative_space_headway_rows,0
+negative_time_headway_rows,0
+lane_id_zero_rows,21072
+lane_id_missing_rows,0
+rows_removed_by_targeted_dropna,0

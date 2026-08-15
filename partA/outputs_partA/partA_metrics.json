@@ -1,0 +1,15 @@
+{
+  "model": "Part A - Simple ANN (Keras)",
+  "architecture": "Input(6)->64->32->1",
+  "optimizer": "Adam",
+  "epochs_trained": 40,
+  "batch_size": 128,
+  "features_count": 6,
+  "params_count": 2561,
+  "split_method": "Grouped by Vehicle_ID",
+  "test_rmse": 4.813133088057866,
+  "test_mae": 2.8436596232983766,
+  "test_r2": 0.8170394403506476,
+  "flagged_samples": 1302,
+  "error_threshold": 10.0
+}
